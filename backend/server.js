@@ -12,7 +12,7 @@ app.use(express.json());
 // Allowed frontend URLs
 const allowedOrigins = (
   process.env.CLIENT_URL ||
-  "http://localhost:5173,https://online-quiz-app-neon.vercel.app"
+  "http://localhost:5173","https://online-quiz-app-neon.vercel.app"
 )
   .split(",")
   .map((origin) => origin.trim());
